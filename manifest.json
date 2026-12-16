@@ -1,4 +1,5 @@
 ﻿{
+  "$schema": "https://raw.githubusercontent.com/bsmg/BSIPA-MetadataFileSchema/master/Schema.json",
   "id": "NoteCutGuide",
   "name": "NoteCutGuide",
   "author": "Kinsi55 and Loloppe",
@@ -9,6 +10,6 @@
     "BSIPA": "^4.3.5",
     "BeatSaberMarkupLanguage": "^1.14.2",
     "CameraUtils": "^1.0.7",
-    "BS Utils":  "^1.14.4"
+    "BS Utils": "^1.14.4"
   }
 }
